@@ -161,7 +161,7 @@ Refer ["Motor Control High Voltage 230VAC-1.5kW Development Board User's Guide"]
 ## 5. DATA VISUALIZATION USING MOTOR CONTROL BLOCKSET (MCB) HOST MODEL
 <p style='text-align: justify;'>The model comes with the initialization required for data visualization using Motor Control Blockset Host Model (MCB Host Model). The MCB Host Model is a Simulink model which facilitates data visualization through the UART Serial Interface.
 
-1. <p style='text-align: justify;'>To establish serial communication with the host PC, connect a micro-USB cable between the host PC and connector J16 on the development board. This interface is also used for programming.
+1. <p style='text-align: justify;'> To establish serial communication with the host PC, connect a micro-USB cable between the host PC and connector J8(USB-UART) on the development board.
 
 2. <p style='text-align: justify;'>Enter the COM port number of the USB connection in the MATLAB script file.
     <p align="left">
